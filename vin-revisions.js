@@ -316,7 +316,7 @@
 
     return {
       status: 'found',
-      message: model.name + 'Rev ' + number,
+      message: model.name + ' Rev ' + number,
       note: notes.join(' '),
       modelKey,
       revisionKey: modelKey + '-r' + number,
