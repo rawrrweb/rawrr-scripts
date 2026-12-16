@@ -55,25 +55,25 @@
     },
 
     'mini-r': {
-      name: 'Mini R',
+      name: 'Mantis Mini R',
       codes: ['PLAB'],
       revisions: MINI_R_REVISIONS
     },
 
     'mini-r17': {
-      name: 'Mini R17',
+      name: 'Mantis Mini R17',
       codes: ['PLAB'],
       revisions: MINI_R_REVISIONS
     },
 
     'mini-48v': {
-      name: '48V Mini',
+      name: 'Mantis Mini (48V)',
       codes: ['CLCB'],
       revisions: []
     },
 
     'mini-pup': {
-      name: 'Mini Pup',
+      name: 'Mantis Mini Pup',
       codes: ['CLCB'],
       revisions: []
     }
